@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salsabila Savira — Virtual Assistant Portfolio</title>
+  <meta name="description" content="Virtual Assistant | Data Entry | Email Marketing | Junior Analyst — Portfolio of Salsabila Savira" />
+  <meta property="og:title" content="Salsabila Savira — Virtual Assistant" />
+  <meta property="og:description" content="VA portfolio: data entry, research, email marketing, spreadsheets, SOPs." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    /* ===== Basic Reset ===== */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height:1.6; color:#111; background:#fff;
+    }
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    :root{
+      --max:1080px;
+      --brand:#111;
+      --muted:#555;
+      --border:#e9e9e9;
+      --card:#fafafa;
+      --accent:#0f62fe; /* soft blue for links/buttons */
+    }
+    .wrap{max-width:var(--max); margin:auto; padding:0 20px}
+
+    /* ===== Header / Nav ===== */
+    header{border-bottom:1px solid var(--border); background:#fff; position:sticky; top:0; z-index:10}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{font-weight:700; letter-spacing:.2px}
+    .menu{display:flex; gap:20px}
+    .menu a{padding:8px 10px; border-radius:8px}
+    .menu a:hover{background:#f3f3f3}
+
+    /* ===== Hero ===== */
+    .hero{padding:64px 0 32px}
+    .hero h1{font-size:clamp(28px,4vw,40px); line-height:1.2; margin:0 0 10px}
+    .hero p{color:var(--muted); margin:0 0 18px}
+    .tags{display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 0}
+    .tag{border:1px solid var(--border); padding:6px 10px; border-radius:999px; font-size:14px; background:#fff}
+    .cta{display:flex; gap:12px; margin-top:22px; flex-wrap:wrap}
+    .btn{display:inline-block; padding:10px 14px; border-radius:10px; font-weight:600; border:1px solid #ddd}
+    .btn.primary{background:var(--accent); color:#fff; border-color:var(--accent)}
+    .btn:hover{filter:brightness(0.97)}
+
+    /* ===== Sections ===== */
+    section{padding:40px 0; border-top:1px solid var(--border)}
+    h2{font-size:22px; margin:0 0 18px}
+    .muted{color:var(--muted);}
+
+    /* ===== Grid ===== */
+    .grid{display:grid; gap:16px}
+    @media(min-width:720px){ .grid.cols-3{grid-template-columns:repeat(3,1fr)} }
+    @media(min-width:720px){ .grid.cols-2{grid-template-columns:repeat(2,1fr)} }
+
+    /* ===== Cards ===== */
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:14px;
+      padding:16px; height:100%; display:flex; flex-direction:column; gap:10px;
+    }
+    .card h3{margin:0 0 6px; font-size:18px}
+    .card p{margin:0; color:var(--muted)}
+    .meta{font-size:13px; color:#6a6a6a}
+    .pill{font-size:12px; padding:4px 8px; border:1px solid var(--border); border-radius:999px; background:#fff}
+
+    /* ===== Footer ===== */
+    footer{border-top:1px solid var(--border); padding:28px 0; color:#666; font-size:14px}
+    .footer-links{display:flex; gap:16px; flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Salsabila Savira</div>
+      <nav class="menu" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <div class="wrap hero">
+    <h1>Virtual Assistant — Data Entry • Research • Email Marketing</h1>
+    <p class="muted">I help small businesses stay organized and grow with clean data, clear processes, and timely support.</p>
+    <div class="tags">
+      <span class="tag">Data Entry & Cleanup</span>
+      <span class="tag">Spreadsheet Automation</span>
+      <span class="tag">Web Research</span>
+      <span class="tag">Email Marketing (Mailchimp)</span>
+      <span class="tag">SOP / Documentation</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Hire Me</a>
+      <a class="btn" href="#work">View Projects</a>
+    </div>
+  </div>
+
+  <!-- ===== Work / Projects ===== -->
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected Projects</h2>
+      <div class="grid cols-3">
+        <!-- Project 1 -->
+        <article class="card">
+          <h3>Typed Documents from Scans</h3>
+          <p>Transcribed two scanned PDFs into Word with original layout, footer, background color, and Arial 11.</p>
+          <p class="meta">Skills: Accuracy, Formatting, MS Word</p>
+          <!-- Optional: add a file in /assets and link it -->
+          <!-- <a class="pill" href="assets/DemoProject1.pdf" target="_blank" rel="noopener">View Sample</a> -->
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <h3>Contact Extraction to CSV</h3>
+          <p>Extracted names & full business contacts from a PDF into a structured CSV/Excel file with clean fields.</p>
+          <p class="meta">Skills: Data Entry, Data Cleaning, Excel</p>
+          <!-- <a class="pill" href="assets/DemoProject2.csv" target="_blank" rel="noopener">Download CSV</a> -->
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <h3>Restaurant Research (TripAdvisor)</h3>
+          <p>Curated 20 NYC restaurants suitable for meetings with required fields: location, price, rating, capacity, notes.</p>
+          <p class="meta">Skills: Web Research, Evaluation, Spreadsheet</p>
+          <!-- <a class="pill" href="assets/DemoProject3.xlsx" target="_blank" rel="noopener">View Spreadsheet</a> -->
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card">
+          <h3>Mailchimp: Welcome & Promo Flow</h3>
+          <p>Designed welcome email + promotional campaign: goals, segmentation, A/B subject lines, schedule, metrics.</p>
+          <p class="meta">Skills: Email Marketing, Copy, Basic Automation</p>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="card">
+          <h3>Notion Portfolio & SOPs</h3>
+          <p>Built a Notion workspace to track tasks, store SOPs, and showcase deliverables for clients.</p>
+          <p class="meta">Skills: Notion, Documentation</p>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="card">
+          <h3>Spreadsheet Cleanup & Checks</h3>
+          <p>Normalized inconsistent entries, added data validation, and built quick checks to reduce errors.</p>
+          <p class="meta">Skills: Excel (basic→advanced)</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Data Entry & Organization</h3>
+          <p>Clean, consistent, on-time. Excel/Google Sheets, CSVs, formatting, validation, deduplication.</p>
+          <p class="meta">Deliverables: formatted sheets, data dictionary, quick how-to notes.</p>
+        </div>
+        <div class="card">
+          <h3>Research & Documentation</h3>
+          <p>Web research with cited sources, summary tables, and clear recommendations. SOPs and checklists.</p>
+          <p class="meta">Deliverables: spreadsheet + brief report.</p>
+        </div>
+        <div class="card">
+          <h3>Email Marketing (Mailchimp)</h3>
+          <p>Welcome, promo, and engagement emails. Audience segmentation, A/B subject lines, basic automation.</p>
+          <p class="meta">Deliverables: copy, campaign setup notes, results snapshot.</p>
+        </div>
+        <div class="card">
+          <h3>Virtual Assistant Support</h3>
+          <p>Scheduling, inbox triage, file organization, meeting notes, and light project coordination.</p>
+          <p class="meta">Deliverables: weekly summary & priorities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <div class="card">
+        <p>Hi, I’m <strong>Salsabila Savira</strong> — a Virtual Assistant with a focus on <em>data entry, research, spreadsheets, and email marketing</em>. I like clean systems, clear communication, and steady improvements. I’m currently building my portfolio and open to short-term and ongoing support.</p>
+        <p class="meta">Background: Sharia Economics (Institut Pertanian Bogor). Based in Indonesia. Time zone: GMT+7.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="card">
+        <p class="muted">Feel free to reach out for projects, collaborations, or questions.</p>
+        <p><strong>Email:</strong> <a href="mailto:hello@salsabilasavira.example">hello@salsabilasavira.example</a></p>
+        <!-- Replace with your real links -->
+        <p><strong>Links:</strong>
+          <a class="pill" href="#" target="_blank" rel="noopener">GitHub</a>
+          <a class="pill" href="#" target="_blank" rel="noopener">Notion Portfolio</a>
+          <a class="pill" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <span>© <span id="y"></span> Salsabila Savira</span>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
